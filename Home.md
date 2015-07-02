@@ -4,11 +4,17 @@ Introduction
 <span class="rvts6">
 </span>
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Create HTML Help, DOC, PDF and print manuals from 1 single source](http://www.helpndoc.com/help-authoring-tool)
+
 About FLIMX
 -----------
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Full-featured multi-format Help generator](http://www.helpndoc.com/help-authoring-tool)
+
 Open FLIMX
 ----------
+
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Full-featured EBook editor](http://www.helpndoc.com/create-epub-ebooks)
 
 Study Manager
 =============
@@ -44,12 +50,12 @@ Study Manager
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Study Manager</span><span class="rvts14"> and select</span><span class="rvts16"> </span><span class="rvts15">Open Study Manager</span>
+<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">Open menu item </span><span class="rvts15">Study Manager</span><span class="rvts14"> and select</span><span class="rvts16"> </span><span class="rvts15">Open Study Manager</span>
 
 <span class="rvts15">
 </span>
 
-<span class="rvts14">As of now, we will use the short command Menu Item &gt; Submenu Item to refer to selecting a menu choice. For the instruction above, the corresponding short command is  </span><span class="rvts15">Study Manager</span><span class="rvts14"> &gt; </span><span class="rvts15">Open Study Manager</span><span class="rvts14">. </span>
+<span class="rvts14">As of now, we will use the short command Menu Item &gt; Submenu Item to refer to selecting a menu choice. For the instruction above, the corresponding short command is Â </span><span class="rvts15">Study Manager</span><span class="rvts14"> &gt; </span><span class="rvts15">Open Study Manager</span><span class="rvts14">. </span>
 
 <span class="rvts14">
 </span>
@@ -90,6 +96,7 @@ Study Manager
 
 [Go back to top](#openstudymanager)<span class="rvts14"> </span>[Go back to chapter](#StudyManager)<span class="rvts14"> </span>[Go to table of contents](#Introduction)
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easily create EPub books](http://www.helpndoc.com/feature-tour)
 
 Study Management
 ----------------
@@ -126,7 +133,7 @@ Study Management
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Study</span><span class="rvts14"> &gt; </span><span class="rvts15">New Study</span>
+<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">Open menu item </span><span class="rvts15">Study</span><span class="rvts14"> &gt; </span><span class="rvts15">New Study</span>
 
 <span class="rvts14">
 </span>
@@ -141,7 +148,7 @@ Study Management
 <span class="rvts14">
 </span>
 
-<span class="rvts14">  </span>![](lib/studymanager_0024.png)
+<span class="rvts14"> Â </span>![](lib/studymanager_0024.png)
 
 <span class="rvts14">
 </span>
@@ -210,6 +217,7 @@ Study Management
 <span class="rvts14">
 </span>
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free Web Help generator](http://www.helpndoc.com)
 
 Subject Management
 ------------------
@@ -246,7 +254,7 @@ Subject Management
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Subject</span><span class="rvts14"> &gt; </span><span class="rvts15">New Subject</span>
+<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">Open menu item </span><span class="rvts15">Subject</span><span class="rvts14"> &gt; </span><span class="rvts15">New Subject</span>
 
 <span class="rvts14">
 </span>
@@ -309,6 +317,8 @@ Subject Management
 ![](lib/subjectmanager_0036.png)
 
 [Back to top](#SubjectManagement)<span class="rvts14"> </span>[Back to chapter](#StudyManager)<span class="rvts14"> </span>[Table of contents](#Introduction)
+
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easily create iPhone documentation](http://www.helpndoc.com/feature-tour/iphone-website-generation)
 
 Subject Information Management
 ------------------------------
@@ -453,12 +463,12 @@ Subject Information Management
 <span class="rvts22">
 </span>
 
--   <span class="rvts22">&lt;</span><span class="rvts22">        </span><span class="rvts22">: less than</span>
--   <span class="rvts22">&gt;</span><span class="rvts22">        </span><span class="rvts22">: greater than</span>
+-   <span class="rvts22">&lt;</span><span class="rvts22"> Â  Â  Â  Â </span><span class="rvts22">: less than</span>
+-   <span class="rvts22">&gt;</span><span class="rvts22"> Â  Â  Â  Â </span><span class="rvts22">: greater than</span>
 -   <span class="rvts22">&lt;=: equal to or less than</span>
 -   <span class="rvts22">&gt;=: equal to or greater than</span>
 -   <span class="rvts22">==: equal to </span>
--   <span class="rvts22">!=</span><span class="rvts22">        </span><span class="rvts22">: not equal to</span>
+-   <span class="rvts22">!=</span><span class="rvts22"> Â  Â  Â  Â </span><span class="rvts22">: not equal to</span>
 
 <span class="rvts22">
 </span>
@@ -542,10 +552,10 @@ Subject Information Management
 <span class="rvts22">
 </span>
 
--   <span class="rvts22">AND  : logical and  (condition A and B must be true)</span>
--   <span class="rvts22">OR    : logical or    (condition A or condition B or both must be true)</span>
+-   <span class="rvts22">AND Â : logical and Â (condition A and B must be true)</span>
+-   <span class="rvts22">OR Â  Â : logical or Â  Â (condition A or condition B or both must be true)</span>
 -   <span class="rvts22">!AND : logical not and (condition A must be true, condition b not true)</span>
--   <span class="rvts22">!OR   : logical not or (condition A or condition B must be true)</span>
+-   <span class="rvts22">!OR Â  : logical not or (condition A or condition B must be true)</span>
 
 <span class="rvts22">
 </span>
@@ -619,8 +629,8 @@ Subject Information Management
 </span>
 
 -   <span class="rvts24">&lt;&lt;</span><span class="rvts22">: Move column to the beginning</span>
--   <span class="rvts24">&lt;</span><span class="rvts24">        </span><span class="rvts22">: Move column to the left</span>
--   <span class="rvts24">&gt;</span><span class="rvts24">        </span><span class="rvts22">: Move column to the right</span>
+-   <span class="rvts24">&lt;</span><span class="rvts24"> Â  Â  Â  Â </span><span class="rvts22">: Move column to the left</span>
+-   <span class="rvts24">&gt;</span><span class="rvts24"> Â  Â  Â  Â </span><span class="rvts22">: Move column to the right</span>
 -   <span class="rvts24">&gt;&gt;</span><span class="rvts22">: Move column to the end</span>
 
 <span class="rvts22">
@@ -632,6 +642,8 @@ Subject Information Management
 </span>
 
 [Back to top](#SubjectInformationManagement)<span class="rvts14"> </span>[Back to chapter](#StudyManager)<span class="rvts14"> </span>[Table of contents](#Introduction)
+
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Produce Kindle eBooks easily](http://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle)
 
 Import Measurement Data
 -----------------------
@@ -657,7 +669,7 @@ Import Measurement Data
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Import Measurement</span><span class="rvts14"> &gt; </span><span class="rvts15">Selected Subject(s) </span>
+<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">Open menu item </span><span class="rvts15">Import Measurement</span><span class="rvts14"> &gt; </span><span class="rvts15">Selected Subject(s) </span>
 
 <span class="rvts15">
 </span>
@@ -729,7 +741,7 @@ Import Measurement Data
 -   <span class="rvts29">Photons:</span><span class="rvts14"> On default, the total and average number of photons for the whole picture are shown in the info subsection. The average number indicates the average amount of photons per pixel.</span>
 -   <span class="rvts29">TAC range: </span><span class="rvts14">TAC (time to amplitude conversion) range in ns represents the reciprocal of the stimulus laser repetition rate. The 12 ns seen in the window below correspond to a stimulus laser repetition rate of ~80 MHz.</span>
 -   <span class="rvts29">Position: </span><span class="rvts14">Specify position of the eye by choosing OD (right eye) or OS (left eye).</span>
--   <span class="rvts29">Resolution/Scaling:</span><span class="rvts14"> It describes the relationship between µm and Pixel. In the picture below, one pixel consists of 34x34 µm. This parameter may be manually acquired from your measurement device. </span>
+-   <span class="rvts29">Resolution/Scaling:</span><span class="rvts14"> It describes the relationship between Âµm and Pixel. In the picture below, one pixel consists of 34x34 Âµm. This parameter may be manually acquired from your measurement device. </span>
 -   <span class="rvts29">Time channel:</span><span class="rvts14"> Select the correct channel in the upper left corner of the File Import Wizard window</span>
 
 <span class="rvts14">
@@ -766,7 +778,7 @@ Import Measurement Data
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Select </span><span class="rvts15">custom</span><span class="rvts14"> in the ROI section. Type in the x and y coordinates in the lower part of the window or create a ROI by moving your cursor over the image and selecting a rectangle.</span>
+<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">Select </span><span class="rvts15">custom</span><span class="rvts14"> in the ROI section. Type in the x and y coordinates in the lower part of the window or create a ROI by moving your cursor over the image and selecting a rectangle.</span>
 
 <span class="rvts14">
 </span>
@@ -776,7 +788,7 @@ Import Measurement Data
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Select </span><span class="rvts15">auto</span><span class="rvts14"> in the ROI section</span>
+<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">Select </span><span class="rvts15">auto</span><span class="rvts14"> in the ROI section</span>
 
 <span class="rvts14">
 </span>
@@ -831,7 +843,7 @@ Import Measurement Data
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Import Measurement</span><span class="rvts14"> &gt; </span><span class="rvts15">Multiple Subjects </span>
+<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">Open menu item </span><span class="rvts15">Import Measurement</span><span class="rvts14"> &gt; </span><span class="rvts15">Multiple Subjects </span>
 
 <span class="rvts15">
 </span>
@@ -897,6 +909,8 @@ Import Measurement Data
 
 [Back to top](#ImportMeasurementData)<span class="rvts14"> </span>[Back to chapter](#StudyManager)<span class="rvts14"> </span>[Table of contents](#Introduction)
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easily create EBooks](http://www.helpndoc.com/feature-tour)
+
 Import Fit Result
 -----------------
 
@@ -921,7 +935,7 @@ Import Fit Result
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Import Fit Result</span><span class="rvts14"> &gt; </span><span class="rvts15">Selected Subject(s) </span><span class="rvts14">.</span>
+<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">Open menu item </span><span class="rvts15">Import Fit Result</span><span class="rvts14"> &gt; </span><span class="rvts15">Selected Subject(s) </span><span class="rvts14">.</span>
 
 <span class="rvts14">
 </span>
@@ -999,12 +1013,12 @@ Import Fit Result
 <span class="rvts28">
 </span>
 
-<span class="rvts14">If you need to import data for a large study, it might be more convenient to import the whole folder instead of importing data for </span>[each subject](#one)<span class="rvts14">. To do this, open FLIMX Study Manager and </span>[select a study](#StudyManagement)<span class="rvts14">. Then,  </span>
+<span class="rvts14">If you need to import data for a large study, it might be more convenient to import the whole folder instead of importing data for </span>[each subject](#one)<span class="rvts14">. To do this, open FLIMX Study Manager and </span>[select a study](#StudyManagement)<span class="rvts14">. Then, Â </span>
 
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Import Fit Result</span><span class="rvts14"> &gt; </span><span class="rvts15">all Subjects </span>
+<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">Open menu item </span><span class="rvts15">Import Fit Result</span><span class="rvts14"> &gt; </span><span class="rvts15">all Subjects </span>
 
 <span class="rvts15">
 </span>
@@ -1096,8 +1110,12 @@ Import Fit Result
 <span class="rvts15">
 </span>
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easily create iPhone documentation](http://www.helpndoc.com/feature-tour/iphone-website-generation)
+
 FLIMXFit
 ========
+
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easy CHM and documentation editor](http://www.helpndoc.com)
 
 FLIMXVis
 ========
@@ -1133,7 +1151,7 @@ FLIMXVis
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">FLIMXVis </span><span class="rvts14">&gt;</span><span class="rvts16"> </span><span class="rvts15">Open FLIMXVis</span>
+<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">Open menu item </span><span class="rvts15">FLIMXVis </span><span class="rvts14">&gt;</span><span class="rvts16"> </span><span class="rvts15">Open FLIMXVis</span>
 
 <span class="rvts15">
 </span>
@@ -1180,6 +1198,8 @@ FLIMXVis
 
 [Back to top](#FLIMXVis)<span class="rvts14"> </span>[Table of contents](#Introduction)
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Create iPhone web-based documentation](http://www.helpndoc.com/feature-tour/iphone-website-generation)
+
 Dataset Options
 ---------------
 
@@ -1208,6 +1228,8 @@ Dataset Options
 
 <span class="rvts14">
 </span>
+
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free Kindle producer](http://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle)
 
 ### Selecting Data
 
@@ -1385,6 +1407,8 @@ Dataset Options
 <span class="rvts14">
 </span>
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Write eBooks for the Kindle](http://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle)
+
 ### Dimensions
 
 <span class="rvts14">FLIMXVis offers three different dimensions:</span>
@@ -1487,6 +1511,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easy to use tool to create HTML Help files and Help web sites](http://www.helpndoc.com/help-authoring-tool)
 
 ### Views
 
@@ -1667,6 +1692,7 @@ Dataset Options
 <span class="rvts19">
 </span>
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Create iPhone web-based documentation](http://www.helpndoc.com/feature-tour/iphone-website-generation)
 
 ### Intensity Overlay
 
@@ -1700,6 +1726,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easily create HTML Help documents](http://www.helpndoc.com/feature-tour)
 
 ### Linear and log10 Colormap
 
@@ -1740,6 +1767,8 @@ Dataset Options
 </span>
 
 [Back to chapter](#DatasetOptions)<span class="rvts14"> </span>[Table of contents](#Introduction)
+
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Create iPhone web-based documentation](http://www.helpndoc.com/feature-tour/iphone-website-generation)
 
 ### Miscellaneous
 
@@ -1807,6 +1836,8 @@ Dataset Options
 </span>
 
 [Back to top](#Miscellaneous)<span class="rvts14"> </span>[Back to chapter](#DatasetOptions)<span class="rvts14"> </span>[Table of contents](#Introduction)
+
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Full-featured EPub generator](http://www.helpndoc.com/create-epub-ebooks)
 
 Supplemental Plots
 ------------------
@@ -1923,9 +1954,9 @@ Supplemental Plots
 <span class="rvts14">
 </span>
 
--   <span class="rvts29">Subject</span><span class="rvts14">        </span><span class="rvts14">        </span><span class="rvts14">        </span><span class="rvts14">: Shows a histogram for a single subject. The current parameter, subject, channel and, if selected, </span>[ROI](#SelectARegionOfInterestROI)<span class="rvts14"> (default) are shown.</span>
--   <span class="rvts29">Study (Condition)</span><span class="rvts14">        </span><span class="rvts14">: Shows a histogram over all subjects within your current </span>[study](#selstudy)<span class="rvts14"> and, if chosen, </span>[condition.](#SubjectInformationManagement)
--   <span class="rvts29">Multiple Studies</span><span class="rvts14">        </span><span class="rvts14">: Shows a histogram over more than one study. To use this option, you must first </span>[define a group](#MultivariateGroupsinMultipleStud)<span class="rvts14">.</span>
+-   <span class="rvts29">Subject</span><span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">: Shows a histogram for a single subject. The current parameter, subject, channel and, if selected, </span>[ROI](#SelectARegionOfInterestROI)<span class="rvts14"> (default) are shown.</span>
+-   <span class="rvts29">Study (Condition)</span><span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">: Shows a histogram over all subjects within your current </span>[study](#selstudy)<span class="rvts14"> and, if chosen, </span>[condition.](#SubjectInformationManagement)
+-   <span class="rvts29">Multiple Studies</span><span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">: Shows a histogram over more than one study. To use this option, you must first </span>[define a group](#MultivariateGroupsinMultipleStud)<span class="rvts14">.</span>
 
 <span class="rvts14">
 </span>
@@ -2072,7 +2103,7 @@ Supplemental Plots
 <span class="rvts14">
 </span>
 
-<span class="rvts19">4.1.5  3D Cross-Sections</span>
+<span class="rvts19">4.1.5 Â 3D Cross-Sections</span>
 
 <span class="rvts19">
 </span>
@@ -2164,6 +2195,8 @@ Supplemental Plots
 
 <span class="rvts14">
 </span>
+
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easy CHM and documentation editor](http://www.helpndoc.com)
 
 Select A Region Of Interest (ROI)
 ---------------------------------
@@ -2300,6 +2333,8 @@ Select A Region Of Interest (ROI)
 <span class="rvts19">
 </span>
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Produce electronic books easily](http://www.helpndoc.com/create-epub-ebooks)
+
 Descriptive Statistics
 ----------------------
 
@@ -2396,6 +2431,8 @@ Descriptive Statistics
 <span class="rvts14">
 </span>
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free help authoring environment](http://www.helpndoc.com/help-authoring-tool)
+
 ### Selection
 
 <span class="rvts14">Options for selecting a </span>
@@ -2423,7 +2460,7 @@ Descriptive Statistics
 <span class="rvts19">
 </span>
 
-<span class="rvts29">4.4.1  Study</span>
+<span class="rvts29">4.4.1 Â Study</span>
 
 <span class="rvts14">
 </span>
@@ -2526,6 +2563,8 @@ Descriptive Statistics
 
 [Back to top](#Selection2)<span class="rvts14"> </span>[Back to chapter](#DescriptiveStatistics)[Table of contents](#Introduction)
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[News and information about help authoring tools and software](http://www.helpauthoringsoftware.com)
+
 ### Histogram and Statistics
 
 <span class="rvts14">Histrogram for one statistic parameter is shown in the </span><span class="rvts13">histogram window</span><span class="rvts14">. Descriptive statistics for each subject within your current study are shown in the </span><span class="rvts13">descriptive statistics window</span><span class="rvts14"> at the bottom of FLIMVis Descriptive Statistics.</span>
@@ -2598,6 +2637,8 @@ Descriptive Statistics
 
 [Back to top](#HistogramandStatistics)<span class="rvts14"> </span>[Back to chapter](#DescriptiveStatistics)[Table of contents](#Introduction)
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Generate Kindle eBooks with ease](http://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle)
+
 ### Export
 
 <span class="rvts14">Options for excel export are located in the upper left window within the descriptive statistics graphic interface. FLIMXVis offers you the possibility to export current or all FLIM Parameters, ROI and channel. Chose </span><span class="rvts15">current</span><span class="rvts14"> or </span><span class="rvts15">all </span><span class="rvts14">by clicking on each arrow and selecting the appropriate option as seen in the picture below.</span>
@@ -2642,6 +2683,8 @@ Descriptive Statistics
 </span>
 
 [Back to top](#Export3)<span class="rvts14"> </span>[Back to chapter](#DescriptiveStatistics)[Table of contents](#Introduction)
+
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free help authoring environment](http://www.helpndoc.com/help-authoring-tool)
 
 Multivariate Groups
 -------------------
@@ -2718,6 +2761,8 @@ Multivariate Groups
 <span class="rvts14">
 </span>
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free help authoring tool](http://www.helpndoc.com/help-authoring-tool)
+
 ### Multivariate Selection
 
 <span class="rvts14">
@@ -2749,6 +2794,8 @@ Multivariate Groups
 </span>
 
 [Back to top](#MultivariateSelection)<span class="rvts14"> </span>[Back to chapter](#MultivariateGroups)[Table of contents](#Introduction)
+
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Produce Kindle eBooks easily](http://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle)
 
 ### Multivariate Group Definition
 
@@ -2788,6 +2835,8 @@ Multivariate Groups
 
 <span class="rvts19">
 </span>
+
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free EPub and documentation generator](http://www.helpndoc.com)
 
 ### Multivariate Groups in Multiple Studies
 
@@ -2884,6 +2933,8 @@ Multivariate Groups
 
 [Back to top](#MultivariateGroupsinMultipleStud)<span class="rvts14"> </span>[Back to chapter](#MultivariateGroups)[Table of contents](#Introduction)
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Single source CHM, PDF, DOC and HTML Help creation](http://www.helpndoc.com/help-authoring-tool)
+
 ### Visualize Multivariate Groups
 
 <span class="rvts14">To visualize your scatter plot, go back to FLIMXVis. </span>
@@ -2923,6 +2974,8 @@ Multivariate Groups
 
 <span class="rvts14">
 </span>
+
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easily create PDF Help documents](http://www.helpndoc.com/feature-tour)
 
 Group Comparison
 ----------------
@@ -3003,6 +3056,8 @@ Group Comparison
 
 <span class="rvts14">
 </span>
+
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free PDF documentation generator](http://www.helpndoc.com)
 
 ### Selection
 
@@ -3150,7 +3205,7 @@ Group Comparison
 <span class="rvts19">
 </span>
 
-<span class="rvts14">To select a test, click on the arrow next to your current test (here: One-sample paired t-test). A list containing the different tests will show up. Click on a test to select it. When selecting Holm-Bonferroni, additional options will pop up. See </span>[Holm-Bonferroni preferences](#pref)<span class="rvts14"> for further information. To change the significance level ? type in a value in the box on the right.</span>
+<span class="rvts14">To select a test, click on the arrow next to your current test (here: One-sample paired t-test). A list containing the different tests will show up. Click on a test to select it. When selecting Holm-Bonferroni, additional options will pop up. See </span>[Holm-Bonferroni preferences](#pref)<span class="rvts14"> for further information. To change the significance level Î± type in a value in the box on the right.</span>
 
 <span class="rvts14">
 </span>
@@ -3161,6 +3216,8 @@ Group Comparison
 </span>
 
 [Back to top](#Selection1)<span class="rvts14"> </span>[Back to chapter](#GroupComparison)[Table of contents](#Introduction)
+
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Generate EPub eBooks with ease](http://www.helpndoc.com/create-epub-ebooks)
 
 ### Display Group Comparison
 
@@ -3203,6 +3260,8 @@ Group Comparison
 
 [Back to top](#DisplayGroupComparison)<span class="rvts14"> </span>[Back to chapter](#GroupComparison)[Table of contents](#Introduction)
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easily create EPub books](http://www.helpndoc.com/feature-tour)
+
 ### T-Test
 
 <span class="rvts14">Using the t-test, you can compare the statistics of pathologic and control group and find a suitable classifier to distinguish these groups. The two options are:</span>
@@ -3210,8 +3269,8 @@ Group Comparison
 <span class="rvts14">
 </span>
 
--   [One-sample paired t-test](#osp)<span class="rvts14">        </span><span class="rvts14">: Test whether your data comes from a standard normal distribution</span>
--   [Two-sample t-test](#ts)<span class="rvts13">        </span><span class="rvts14">        </span><span class="rvts14">: Test the relation of the mean values from two independent samples. Use </span>[Wilcoxon](#WilcoxonTest)<span class="rvts14">-test if your data does not come from a normal distribution.</span>
+-   [One-sample paired t-test](#osp)<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">: Test whether your data comes from a standard normal distribution</span>
+-   [Two-sample t-test](#ts)<span class="rvts13"> Â  Â  Â  Â </span><span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">: Test the relation of the mean values from two independent samples. Use </span>[Wilcoxon](#WilcoxonTest)<span class="rvts14">-test if your data does not come from a normal distribution.</span>
 
 <span class="rvts14">
 </span>
@@ -3232,8 +3291,8 @@ Group Comparison
 <span class="rvts14">
 </span>
 
--   [Group Information](#GroupInformation)<span class="rvts14">        </span><span class="rvts14">: Table and visualization of histogram data. This is the same for all tests.</span>
--   [Test Results](#TTest)<span class="rvts14">        </span><span class="rvts14">        </span><span class="rvts14">: Test Results. See </span>[one-sample paired t-test](#osp)<span class="rvts14"> and </span>[two-sample t-test](#ts)<span class="rvts14"> for more information.</span>
+-   [Group Information](#GroupInformation)<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">: Table and visualization of histogram data. This is the same for all tests.</span>
+-   [Test Results](#TTest)<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">: Test Results. See </span>[one-sample paired t-test](#osp)<span class="rvts14"> and </span>[two-sample t-test](#ts)<span class="rvts14"> for more information.</span>
 
 <span class="rvts14">
 </span>
@@ -3312,6 +3371,8 @@ Group Comparison
 
 [Back to top](#TTest)<span class="rvts14"> </span>[Back to chapter](#GroupComparison)[Table of contents](#Introduction)
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free HTML Help documentation generator](http://www.helpndoc.com)
+
 ### Wilcoxon Test
 
 <span class="rvts14">Using Wilcoxon Tests, you can compare the statistics of pathologic and control group and find a suitable classifier to distinguish these groups. The two options are:</span>
@@ -3322,8 +3383,8 @@ Group Comparison
 <span class="rvts14">
 </span>
 
--   <span class="rvts14">Wilcoxon </span>[signed rank test](#srt)<span class="rvts14"> : Test whether the population mean ranks on your data differ  </span>
--   <span class="rvts14">Wilcoxon </span>[rank-sum test](#rst)<span class="rvts14"> </span><span class="rvts14">        </span><span class="rvts14">:  Test whether your groups belong to the same population</span>
+-   <span class="rvts14">Wilcoxon </span>[signed rank test](#srt)<span class="rvts14"> : Test whether the population mean ranks on your data differ Â </span>
+-   <span class="rvts14">Wilcoxon </span>[rank-sum test](#rst)<span class="rvts14"> </span><span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">: Â Test whether your groups belong to the same population</span>
 
 <span class="rvts14">
 </span>
@@ -3341,8 +3402,8 @@ Group Comparison
 <span class="rvts14">
 </span>
 
--   [Group Information](#GroupInformation)<span class="rvts14">        </span><span class="rvts14">: Table and visualization of histogram data. This is the same for all tests.</span>
--   [Test Results](#TTest)<span class="rvts14">        </span><span class="rvts14">        </span><span class="rvts14">: Test Results. See  for more information.</span>
+-   [Group Information](#GroupInformation)<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">: Table and visualization of histogram data. This is the same for all tests.</span>
+-   [Test Results](#TTest)<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">: Test Results. See Â for more information.</span>
 
 <span class="rvts14">
 </span>
@@ -3414,6 +3475,8 @@ Group Comparison
 </span>
 
 [Back to top](#WilcoxonTest)<span class="rvts14"> </span>[Back to chapter](#GroupComparison)[Table of contents](#Introduction)
+
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Write eBooks for the Kindle](http://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle)
 
 ### Holm-Bonferroni Method
 
@@ -3647,6 +3710,8 @@ Group Comparison
 <span class="rvts14">
 </span>
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Full-featured multi-format Help generator](http://www.helpndoc.com/help-authoring-tool)
+
 ### Group Information
 
 <span class="rvts14">The section group information contains </span>
@@ -3773,6 +3838,8 @@ Group Comparison
 
 [Back to top](#HolmBonferroniMethod)<span class="rvts14"> </span>[Back to chapter](#GroupComparison)[Table of contents](#Introduction)
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easily create Help documents](http://www.helpndoc.com/feature-tour)
+
 ### Export
 
 <span class="rvts14">FLIMXVis offers you the possibility to export </span>
@@ -3882,6 +3949,8 @@ Group Comparison
 </span>
 
 [Back to top](#Export2)<span class="rvts14"> </span>[Back to chapter](#GroupComparison)[Table of contents](#Introduction)
+
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free EPub producer](http://www.helpndoc.com/create-epub-ebooks)
 
 Export
 ------
@@ -4029,6 +4098,8 @@ Export
 <span class="rvts14">
 </span>
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free CHM Help documentation generator](http://www.helpndoc.com)
+
 Settings
 --------
 
@@ -4046,6 +4117,8 @@ Settings
 <span class="rvts14">
 </span>
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free EPub producer](http://www.helpndoc.com/create-epub-ebooks)
+
 ### Filtering
 
 <span class="rvts14">To open FLIMX Filtering Options from FLIMXVIS,</span>
@@ -4053,7 +4126,7 @@ Settings
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Settings</span><span class="rvts14"> and select</span><span class="rvts16"> </span><span class="rvts15">Filtering</span>
+<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">Open menu item </span><span class="rvts15">Settings</span><span class="rvts14"> and select</span><span class="rvts16"> </span><span class="rvts15">Filtering</span>
 
 <span class="rvts15">
 </span>
@@ -4117,6 +4190,8 @@ Settings
 <span class="rvts14">
 </span>
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[What is a Help Authoring tool?](http://www.helpauthoringsoftware.com)
+
 ### Statistics
 
 <span class="rvts14">To open FLIMX Statistics Options from FLIMXVIS,</span>
@@ -4124,7 +4199,7 @@ Settings
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Settings</span><span class="rvts14"> and select</span><span class="rvts16"> </span><span class="rvts15">Statistics</span>
+<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">Open menu item </span><span class="rvts15">Settings</span><span class="rvts14"> and select</span><span class="rvts16"> </span><span class="rvts15">Statistics</span>
 
 <span class="rvts15">
 </span>
@@ -4177,6 +4252,8 @@ Settings
 
 [Back to top](#Statistics)<span class="rvts14"> </span>[Back to chapter](#Settings)[Table of contents](#Introduction)
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free PDF documentation generator](http://www.helpndoc.com)
+
 ### Export
 
 <span class="rvts14">To open FLIMX Export Options from FLIMXVIS,</span>
@@ -4184,7 +4261,7 @@ Settings
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Settings</span><span class="rvts14"> and select</span><span class="rvts16"> </span><span class="rvts15">Export</span>
+<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">Open menu item </span><span class="rvts15">Settings</span><span class="rvts14"> and select</span><span class="rvts16"> </span><span class="rvts15">Export</span>
 
 <span class="rvts15">
 </span>
@@ -4236,14 +4313,16 @@ Settings
 
 [Back to top](#Export)<span class="rvts14"> </span>[Back to chapter](#Settings)[Table of contents](#Introduction)
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free help authoring tool](http://www.helpndoc.com/help-authoring-tool)
+
 ### Visualization
 
-<span class="rvts14">To open FLIMX Visualization Options from </span>[FLIMXVIS](#FLIMXVis)<span class="rvts14">,  </span>
+<span class="rvts14">To open FLIMX Visualization Options from </span>[FLIMXVIS](#FLIMXVis)<span class="rvts14">, Â </span>
 
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Settings</span><span class="rvts14"> &gt; </span><span class="rvts15">Visualization</span>
+<span class="rvts14"> Â  Â  Â  Â </span><span class="rvts14">Open menu item </span><span class="rvts15">Settings</span><span class="rvts14"> &gt; </span><span class="rvts15">Visualization</span>
 
 <span class="rvts15">
 </span>
@@ -4567,7 +4646,7 @@ Settings
 <span class="rvts29">
 </span>
 
-<span class="rvts14">When using </span>[multivariate](#multiv)<span class="rvts14"> view, FLIMXVis allows you to use separate offset and scaling parameters for each stacked plot. This might be useful when visualizing two </span><span class="rvts13">FLIM Parameters</span><span class="rvts14"> with  different properties. </span>
+<span class="rvts14">When using </span>[multivariate](#multiv)<span class="rvts14"> view, FLIMXVis allows you to use separate offset and scaling parameters for each stacked plot. This might be useful when visualizing two </span><span class="rvts13">FLIM Parameters</span><span class="rvts14"> with Â different properties. </span>
 
 <span class="rvts14">
 </span>
@@ -4636,11 +4715,11 @@ Settings
 <span class="rvts29">
 </span>
 
-<span class="rvts14">To set a Window size for FLIMXVis, click on the arrow next to your current window size as demonstrated in the picture below.  Select which window size you wish to use by clicking on it. Select </span><span class="rvts15">OK</span><span class="rvts14"> to save your settings and close the window or </span><span class="rvts15">Cancel</span><span class="rvts14"> to exit without saving.</span>
+<span class="rvts14">To set a Window size for FLIMXVis, click on the arrow next to your current window size as demonstrated in the picture below. Â Select which window size you wish to use by clicking on it. Select </span><span class="rvts15">OK</span><span class="rvts14"> to save your settings and close the window or </span><span class="rvts15">Cancel</span><span class="rvts14"> to exit without saving.</span>
 
--   <span class="rvts29">Small</span><span class="rvts29">        </span><span class="rvts14">: Optimized for a resolution of 1366x768 pixels</span>
--   <span class="rvts29">Medium</span><span class="rvts29">        </span><span class="rvts14">: Any resolution in between</span>
--   <span class="rvts29">Large</span><span class="rvts29">        </span><span class="rvts14">: Optimized for Full HD resolution (1920x1080)</span>
+-   <span class="rvts29">Small</span><span class="rvts29"> Â  Â  Â  Â </span><span class="rvts14">: Optimized for a resolution of 1366x768 pixels</span>
+-   <span class="rvts29">Medium</span><span class="rvts29"> Â  Â  Â  Â </span><span class="rvts14">: Any resolution in between</span>
+-   <span class="rvts29">Large</span><span class="rvts29"> Â  Â  Â  Â </span><span class="rvts14">: Optimized for Full HD resolution (1920x1080)</span>
 
 <span class="rvts29">
 </span>
@@ -4667,6 +4746,8 @@ Settings
 
 [Back to top](#Visualization)<span class="rvts14"> </span>[Back to chapter](#Settings)[Table of contents](#Introduction)
 
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free help authoring environment](http://www.helpndoc.com/help-authoring-tool)
+
 Glossary
 ========
 
@@ -4686,4 +4767,6 @@ Glossary
 
 <span class="rvts14">FLIM Parameters are....blabla...</span>
 
-Copyright © 2015 by Karina Kring and Matthias Klemm. All Rights Reserved.
+<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Generate Kindle eBooks with ease](http://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle)
+
+Copyright Â© 2015 by Karina Kring and Matthias Klemm. All Rights Reserved.
