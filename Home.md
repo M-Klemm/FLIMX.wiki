@@ -4,17 +4,11 @@ Introduction
 <span class="rvts6">
 </span>
 
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Create HTML Help, DOC, PDF and print manuals from 1 single source](http://www.helpndoc.com/help-authoring-tool)
-
 About FLIMX
 -----------
 
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Full-featured multi-format Help generator](http://www.helpndoc.com/help-authoring-tool)
-
 Open FLIMX
 ----------
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Full-featured EBook editor](http://www.helpndoc.com/create-epub-ebooks)
 
 Study Manager
 =============
@@ -50,17 +44,16 @@ Study Manager
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Study Manager</span><span class="rvts14"> and select</span><span class="rvts16"> </span><span class="rvts15">Open Study Manager</span>
+<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Study Manager</span><span class="rvts14"> and select</span><span class="rvts16"> </span><span class="rvts15">Open Study Manager</span>
 
 <span class="rvts15">
 </span>
 
-<span class="rvts14">As of now, we will use the short command Menu Item &gt; Submenu Item to refer to selecting a menu choice. For the instruction above, the corresponding short command is  </span><span class="rvts15">Study Manager</span><span class="rvts14"> &gt; </span><span class="rvts15">Open Study Manager</span><span class="rvts14">. </span>
+<span class="rvts14">As of now, we will use the short command Menu Item &gt; Submenu Item to refer to selecting a menu choice. For the instruction above, the corresponding short command is  </span><span class="rvts15">Study Manager</span><span class="rvts14"> &gt; </span><span class="rvts15">Open Study Manager</span><span class="rvts14">. </span>
 
 <span class="rvts14">
 </span>
-
-![](lib/0000.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/0000.png)
 
 <span class="rvts14">
 </span>
@@ -89,14 +82,12 @@ Study Manager
 <span class="rvts14">
 </span>
 
-![](lib/openstudymanager_023.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/openstudymanager_023.png)
 
 <span class="rvts14">
 </span>
 
 [Go back to top](#openstudymanager)<span class="rvts14"> </span>[Go back to chapter](#StudyManager)<span class="rvts14"> </span>[Go to table of contents](#Introduction)
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easily create EPub books](http://www.helpndoc.com/feature-tour)
 
 Study Management
 ----------------
@@ -133,12 +124,12 @@ Study Management
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Study</span><span class="rvts14"> &gt; </span><span class="rvts15">New Study</span>
+<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Study</span><span class="rvts14"> &gt; </span><span class="rvts15">New Study</span>
 
 <span class="rvts14">
 </span>
 
-![](lib/0001.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/0001.png)
 
 <span class="rvts14">
 </span>
@@ -148,7 +139,7 @@ Study Management
 <span class="rvts14">
 </span>
 
-<span class="rvts14">  </span>![](lib/studymanager_0024.png)
+<span class="rvts14">  </span>![](https://github.com/M-Klemm/FLIMX/wiki/lib/studymanager_0024.png)
 
 <span class="rvts14">
 </span>
@@ -169,7 +160,7 @@ Study Management
 <span class="rvts14">
 </span>
 
-![](lib/studymanager_0047.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/studymanager_0047.png)
 
 <span class="rvts14">
 </span>
@@ -204,7 +195,7 @@ Study Management
 <span class="rvts14">
 </span>
 
-![](lib/0002.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/0002.png)
 
 <span class="rvts14">
 </span>
@@ -216,8 +207,6 @@ Study Management
 
 <span class="rvts14">
 </span>
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free Web Help generator](http://www.helpndoc.com)
 
 Subject Management
 ------------------
@@ -254,7 +243,7 @@ Subject Management
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Subject</span><span class="rvts14"> &gt; </span><span class="rvts15">New Subject</span>
+<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Subject</span><span class="rvts14"> &gt; </span><span class="rvts15">New Subject</span>
 
 <span class="rvts14">
 </span>
@@ -264,7 +253,7 @@ Subject Management
 <span class="rvts14">
 </span>
 
-![](lib/subjectmanager_0014.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/subjectmanager_0014.png)
 
 <span class="rvts14">
 </span>
@@ -274,7 +263,7 @@ Subject Management
 <span class="rvts14">
 </span>
 
-![](lib/studmanager_01.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/studmanager_01.png)
 
 <span class="rvts14">
 </span>
@@ -297,7 +286,7 @@ Subject Management
 <span class="rvts14">
 </span>
 
-![](lib/subjectmanager_0024.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/subjectmanager_0024.png)
 
 [Back to top](#SubjectManagement)<span class="rvts14"> </span>[Back to chapter](#StudyManager)<span class="rvts14"> </span>[Table of contents](#Introduction)
 
@@ -314,11 +303,9 @@ Subject Management
 <span class="rvts14">
 </span>
 
-![](lib/subjectmanager_0036.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/subjectmanager_0036.png)
 
 [Back to top](#SubjectManagement)<span class="rvts14"> </span>[Back to chapter](#StudyManager)<span class="rvts14"> </span>[Table of contents](#Introduction)
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easily create iPhone documentation](http://www.helpndoc.com/feature-tour/iphone-website-generation)
 
 Subject Information Management
 ------------------------------
@@ -374,7 +361,7 @@ Subject Information Management
 <span class="rvts22">
 </span>
 
-![](lib/conditions_001.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/conditions_001.png)
 
 <span class="rvts22">
 </span>
@@ -384,7 +371,7 @@ Subject Information Management
 <span class="rvts22">
 </span>
 
-![](lib/conditions_002.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/conditions_002.png)
 
 <span class="rvts15">
 </span>
@@ -397,7 +384,7 @@ Subject Information Management
 <span class="rvts22">
 </span>
 
-![](lib/conditions_003.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/conditions_003.png)
 
 <span class="rvts22">
 </span>
@@ -410,7 +397,7 @@ Subject Information Management
 <span class="rvts22">
 </span>
 
-![](lib/conditions_004.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/conditions_004.png)
 
 [Back to top](#SubjectInformationManagement)<span class="rvts14"> </span>[Back to chapter](#StudyManager)<span class="rvts14"> </span>[Table of contents](#Introduction)
 
@@ -430,7 +417,7 @@ Subject Information Management
 <span class="rvts22">
 </span>
 
-![](lib/conditions_001.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/conditions_001.png)
 
 <span class="rvts22">
 </span>
@@ -443,7 +430,7 @@ Subject Information Management
 <span class="rvts22">
 </span>
 
-![](lib/conditions_005.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/conditions_005.png)
 
 <span class="rvts22">
 </span>
@@ -463,17 +450,17 @@ Subject Information Management
 <span class="rvts22">
 </span>
 
--   <span class="rvts22">&lt;</span><span class="rvts22">        </span><span class="rvts22">: less than</span>
--   <span class="rvts22">&gt;</span><span class="rvts22">        </span><span class="rvts22">: greater than</span>
+-   <span class="rvts22">&lt;</span><span class="rvts22">        </span><span class="rvts22">: less than</span>
+-   <span class="rvts22">&gt;</span><span class="rvts22">        </span><span class="rvts22">: greater than</span>
 -   <span class="rvts22">&lt;=: equal to or less than</span>
 -   <span class="rvts22">&gt;=: equal to or greater than</span>
 -   <span class="rvts22">==: equal to </span>
--   <span class="rvts22">!=</span><span class="rvts22">        </span><span class="rvts22">: not equal to</span>
+-   <span class="rvts22">!=</span><span class="rvts22">        </span><span class="rvts22">: not equal to</span>
 
 <span class="rvts22">
 </span>
 
-![](lib/conditions_007.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/conditions_007.png)
 
 <span class="rvts22">
 </span>
@@ -488,7 +475,7 @@ Subject Information Management
 <span class="rvts22">
 </span>
 
-![](lib/conditions_006.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/conditions_006.png)
 
 <span class="rvts22">
 </span>
@@ -516,7 +503,7 @@ Subject Information Management
 <span class="rvts22">
 </span>
 
-![](lib/conditions_001.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/conditions_001.png)
 
 <span class="rvts22">
 </span>
@@ -534,7 +521,7 @@ Subject Information Management
 <span class="rvts22">
 </span>
 
-![](lib/conditions_0078.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/conditions_0078.png)
 
 <span class="rvts22">
 </span>
@@ -552,10 +539,10 @@ Subject Information Management
 <span class="rvts22">
 </span>
 
--   <span class="rvts22">AND  : logical and  (condition A and B must be true)</span>
--   <span class="rvts22">OR    : logical or    (condition A or condition B or both must be true)</span>
+-   <span class="rvts22">AND  : logical and  (condition A and B must be true)</span>
+-   <span class="rvts22">OR    : logical or    (condition A or condition B or both must be true)</span>
 -   <span class="rvts22">!AND : logical not and (condition A must be true, condition b not true)</span>
--   <span class="rvts22">!OR   : logical not or (condition A or condition B must be true)</span>
+-   <span class="rvts22">!OR   : logical not or (condition A or condition B must be true)</span>
 
 <span class="rvts22">
 </span>
@@ -568,7 +555,7 @@ Subject Information Management
 <span class="rvts28">
 </span>
 
-![](lib/cond_009.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/cond_009.png)
 
 <span class="rvts22">
 </span>
@@ -586,7 +573,7 @@ Subject Information Management
 <span class="rvts22">
 </span>
 
-![](lib/cond_010.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/cond_010.png)
 
 <span class="rvts22">
 </span>
@@ -629,21 +616,19 @@ Subject Information Management
 </span>
 
 -   <span class="rvts24">&lt;&lt;</span><span class="rvts22">: Move column to the beginning</span>
--   <span class="rvts24">&lt;</span><span class="rvts24">        </span><span class="rvts22">: Move column to the left</span>
--   <span class="rvts24">&gt;</span><span class="rvts24">        </span><span class="rvts22">: Move column to the right</span>
+-   <span class="rvts24">&lt;</span><span class="rvts24">        </span><span class="rvts22">: Move column to the left</span>
+-   <span class="rvts24">&gt;</span><span class="rvts24">        </span><span class="rvts22">: Move column to the right</span>
 -   <span class="rvts24">&gt;&gt;</span><span class="rvts22">: Move column to the end</span>
 
 <span class="rvts22">
 </span>
 
-![](lib/conditions_008.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/conditions_008.png)
 
 <span class="rvts21">
 </span>
 
 [Back to top](#SubjectInformationManagement)<span class="rvts14"> </span>[Back to chapter](#StudyManager)<span class="rvts14"> </span>[Table of contents](#Introduction)
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Produce Kindle eBooks easily](http://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle)
 
 Import Measurement Data
 -----------------------
@@ -669,12 +654,12 @@ Import Measurement Data
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Import Measurement</span><span class="rvts14"> &gt; </span><span class="rvts15">Selected Subject(s) </span>
+<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Import Measurement</span><span class="rvts14"> &gt; </span><span class="rvts15">Selected Subject(s) </span>
 
 <span class="rvts15">
 </span>
 
-![](lib/importmeasurement_0013.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importmeasurement_0013.png)
 
 <span class="rvts15">
 </span>
@@ -689,7 +674,7 @@ Import Measurement Data
 <span class="rvts14">
 </span>
 
-![](lib/importmeasurement_0024.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importmeasurement_0024.png)
 
 <span class="rvts14">
 </span>
@@ -699,7 +684,7 @@ Import Measurement Data
 <span class="rvts14">
 </span>
 
-![](lib/importmeasurement_0034.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importmeasurement_0034.png)
 
 <span class="rvts14">
 </span>
@@ -749,7 +734,7 @@ Import Measurement Data
 
 <span class="rvts14">Options for position, resolution and channel are indicated by arrows in the picture below.</span>
 
-![](lib/importmeasurement_0031.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importmeasurement_0031.png)
 
 <span class="rvts14">
 </span>
@@ -778,7 +763,7 @@ Import Measurement Data
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Select </span><span class="rvts15">custom</span><span class="rvts14"> in the ROI section. Type in the x and y coordinates in the lower part of the window or create a ROI by moving your cursor over the image and selecting a rectangle.</span>
+<span class="rvts14">        </span><span class="rvts14">Select </span><span class="rvts15">custom</span><span class="rvts14"> in the ROI section. Type in the x and y coordinates in the lower part of the window or create a ROI by moving your cursor over the image and selecting a rectangle.</span>
 
 <span class="rvts14">
 </span>
@@ -788,7 +773,7 @@ Import Measurement Data
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Select </span><span class="rvts15">auto</span><span class="rvts14"> in the ROI section</span>
+<span class="rvts14">        </span><span class="rvts14">Select </span><span class="rvts15">auto</span><span class="rvts14"> in the ROI section</span>
 
 <span class="rvts14">
 </span>
@@ -803,7 +788,7 @@ Import Measurement Data
 <span class="rvts14">
 </span>
 
-![](lib/importmeasurement_0046.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importmeasurement_0046.png)
 
 <span class="rvts14">
 </span>
@@ -818,7 +803,7 @@ Import Measurement Data
 <span class="rvts14">
 </span>
 
-![](lib/importmeasurement_0057.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importmeasurement_0057.png)
 
 <span class="rvts19">
 </span>
@@ -843,7 +828,7 @@ Import Measurement Data
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Import Measurement</span><span class="rvts14"> &gt; </span><span class="rvts15">Multiple Subjects </span>
+<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Import Measurement</span><span class="rvts14"> &gt; </span><span class="rvts15">Multiple Subjects </span>
 
 <span class="rvts15">
 </span>
@@ -853,7 +838,7 @@ Import Measurement Data
 <span class="rvts14">
 </span>
 
-![](lib/importmultiple_000.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importmultiple_000.png)
 
 <span class="rvts14">
 </span>
@@ -869,7 +854,7 @@ Import Measurement Data
 <span class="rvts28">
 </span>
 
-![](lib/importmeasurement_0024.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importmeasurement_0024.png)
 
 <span class="rvts14">
 </span>
@@ -879,7 +864,7 @@ Import Measurement Data
 <span class="rvts14">
 </span>
 
-![](lib/importmultiple_002.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importmultiple_002.png)
 
 <span class="rvts15">
 </span>
@@ -892,7 +877,7 @@ Import Measurement Data
 <span class="rvts14">
 </span>
 
-![](lib/importmultiple_004.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importmultiple_004.png)
 
 <span class="rvts14">
 </span>
@@ -902,14 +887,12 @@ Import Measurement Data
 <span class="rvts28">
 </span>
 
-![](lib/importmultiple_005.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importmultiple_005.png)
 
 <span class="rvts14">
 </span>
 
 [Back to top](#ImportMeasurementData)<span class="rvts14"> </span>[Back to chapter](#StudyManager)<span class="rvts14"> </span>[Table of contents](#Introduction)
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easily create EBooks](http://www.helpndoc.com/feature-tour)
 
 Import Fit Result
 -----------------
@@ -935,12 +918,12 @@ Import Fit Result
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Import Fit Result</span><span class="rvts14"> &gt; </span><span class="rvts15">Selected Subject(s) </span><span class="rvts14">.</span>
+<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Import Fit Result</span><span class="rvts14"> &gt; </span><span class="rvts15">Selected Subject(s) </span><span class="rvts14">.</span>
 
 <span class="rvts14">
 </span>
 
-![](lib/importfit_0013.png)<span class="rvts14"> </span>
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importfit_0013.png)<span class="rvts14"> </span>
 
 <span class="rvts14">
 </span>
@@ -953,7 +936,7 @@ Import Fit Result
 <span class="rvts28">
 </span>
 
-![](lib/importfit_0024.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importfit_0024.png)
 
 <span class="rvts28">
 </span>
@@ -978,7 +961,7 @@ Import Fit Result
 <span class="rvts14">
 </span>
 
-![](lib/importfit_0047.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importfit_0047.png)
 
 <span class="rvts14">
 </span>
@@ -988,7 +971,7 @@ Import Fit Result
 <span class="rvts14">
 </span>
 
-![](lib/importfit_0057.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importfit_0057.png)
 
 <span class="rvts28">
 </span>
@@ -998,7 +981,7 @@ Import Fit Result
 <span class="rvts28">
 </span>
 
-![](lib/importfit_0068.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importfit_0068.png)
 
 <span class="rvts28">
 </span>
@@ -1013,12 +996,12 @@ Import Fit Result
 <span class="rvts28">
 </span>
 
-<span class="rvts14">If you need to import data for a large study, it might be more convenient to import the whole folder instead of importing data for </span>[each subject](#one)<span class="rvts14">. To do this, open FLIMX Study Manager and </span>[select a study](#StudyManagement)<span class="rvts14">. Then,  </span>
+<span class="rvts14">If you need to import data for a large study, it might be more convenient to import the whole folder instead of importing data for </span>[each subject](#one)<span class="rvts14">. To do this, open FLIMX Study Manager and </span>[select a study](#StudyManagement)<span class="rvts14">. Then,  </span>
 
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Import Fit Result</span><span class="rvts14"> &gt; </span><span class="rvts15">all Subjects </span>
+<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Import Fit Result</span><span class="rvts14"> &gt; </span><span class="rvts15">all Subjects </span>
 
 <span class="rvts15">
 </span>
@@ -1028,7 +1011,7 @@ Import Fit Result
 <span class="rvts28">
 </span>
 
-![](lib/importmultiple_006.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importmultiple_006.png)
 
 <span class="rvts15">
 </span>
@@ -1038,7 +1021,7 @@ Import Fit Result
 <span class="rvts14">
 </span>
 
-![](lib/importmultiple_007.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importmultiple_007.png)
 
 <span class="rvts14">
 </span>
@@ -1048,7 +1031,7 @@ Import Fit Result
 <span class="rvts14">
 </span>
 
-![](lib/importmultiple_008.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importmultiple_008.png)
 
 <span class="rvts28">A window will open allowing you to browse your files. </span><span class="rvts14">FLIMX uses ASCII files for fitting results. As seen below, the fitting results consist of amplitude (a) and time (t) parameters. Corresponding amplitude and time parameters must be imported simultaneously, otherwise an error will occur. </span>
 
@@ -1068,7 +1051,7 @@ Import Fit Result
 <span class="rvts14">
 </span>
 
-![](lib/importfit_0047.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importfit_0047.png)
 
 <span class="rvts14">
 </span>
@@ -1078,7 +1061,7 @@ Import Fit Result
 <span class="rvts14">
 </span>
 
-![](lib/importfit_0057.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importfit_0057.png)
 
 <span class="rvts14">
 </span>
@@ -1091,7 +1074,7 @@ Import Fit Result
 <span class="rvts14">
 </span>
 
-![](lib/importfit_007.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/importfit_007.png)
 
 <span class="rvts14">
 </span>
@@ -1110,12 +1093,8 @@ Import Fit Result
 <span class="rvts15">
 </span>
 
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easily create iPhone documentation](http://www.helpndoc.com/feature-tour/iphone-website-generation)
-
 FLIMXFit
 ========
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easy CHM and documentation editor](http://www.helpndoc.com)
 
 FLIMXVis
 ========
@@ -1151,19 +1130,19 @@ FLIMXVis
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">FLIMXVis </span><span class="rvts14">&gt;</span><span class="rvts16"> </span><span class="rvts15">Open FLIMXVis</span>
+<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">FLIMXVis </span><span class="rvts14">&gt;</span><span class="rvts16"> </span><span class="rvts15">Open FLIMXVis</span>
 
 <span class="rvts15">
 </span>
 
-![](lib/openflimxvis_0012.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/openflimxvis_0012.png)
 
 <span class="rvts14">
 </span>
 
 <span class="rvts14">A window with FLIMXVis will pop up:</span>
 
-![](lib/openflimxvis_0023.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/openflimxvis_0023.png)
 
 <span class="rvts14">
 </span>
@@ -1191,14 +1170,12 @@ FLIMXVis
 <span class="rvts14">
 </span>
 
-![](lib/windows1.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/windows1.png)
 
 <span class="rvts14">
 </span>
 
 [Back to top](#FLIMXVis)<span class="rvts14"> </span>[Table of contents](#Introduction)
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Create iPhone web-based documentation](http://www.helpndoc.com/feature-tour/iphone-website-generation)
 
 Dataset Options
 ---------------
@@ -1218,7 +1195,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_dataset000.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_dataset000.png)
 
 <span class="rvts14">
 </span>
@@ -1228,8 +1205,6 @@ Dataset Options
 
 <span class="rvts14">
 </span>
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free Kindle producer](http://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle)
 
 ### Selecting Data
 
@@ -1261,7 +1236,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_select0013.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_select0013.png)
 
 <span class="rvts14">
 </span>
@@ -1271,7 +1246,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_select0023.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_select0023.png)
 
 <span class="rvts14">
 </span>
@@ -1284,7 +1259,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_select0034.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_select0034.png)
 
 <span class="rvts14">
 </span>
@@ -1321,7 +1296,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/cond_000.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/cond_000.png)
 
 <span class="rvts14">
 </span>
@@ -1341,7 +1316,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_select0014.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_select0014.png)
 
 <span class="rvts14">
 </span>
@@ -1361,7 +1336,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_select0045.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_select0045.png)
 
 <span class="rvts14">
 </span>
@@ -1381,7 +1356,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_select0056.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_select0056.png)
 
 <span class="rvts14">
 </span>
@@ -1397,7 +1372,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_select0067.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_select0067.png)
 
 <span class="rvts14">
 </span>
@@ -1406,8 +1381,6 @@ Dataset Options
 
 <span class="rvts14">
 </span>
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Write eBooks for the Kindle](http://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle)
 
 ### Dimensions
 
@@ -1428,7 +1401,7 @@ Dataset Options
 <span class="rvts33">
 </span>
 
-![](lib/views_0012.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/views_0012.png)
 
 <span class="rvts14">
 </span>
@@ -1463,7 +1436,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/views_0078.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/views_0078.png)
 
 <span class="rvts33">
 </span>
@@ -1498,7 +1471,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/views_00910.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/views_00910.png)
 
 <span class="rvts14">
 </span>
@@ -1510,8 +1483,6 @@ Dataset Options
 
 <span class="rvts14">
 </span>
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easy to use tool to create HTML Help files and Help web sites](http://www.helpndoc.com/help-authoring-tool)
 
 ### Views
 
@@ -1533,7 +1504,7 @@ Dataset Options
 <span class="rvts33">
 </span>
 
-![](lib/unimulti_000.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/unimulti_000.png)
 
 <span class="rvts14">
 </span>
@@ -1578,7 +1549,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/multiv_000.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/multiv_000.png)
 
 [Back to top](#Views)<span class="rvts14"> </span>[Back to chapter](#DatasetOptions)<span class="rvts14"> </span>[Table of contents](#Introduction)
 
@@ -1615,7 +1586,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/multiv_001.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/multiv_001.png)
 
 <span class="rvts14">
 </span>
@@ -1631,7 +1602,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/scatter_011.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/scatter_011.png)
 
 <span class="rvts14">
 </span>
@@ -1672,7 +1643,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/multiv_002.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/multiv_002.png)
 
 <span class="rvts14">
 </span>
@@ -1682,7 +1653,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/scatter_011.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/scatter_011.png)
 
 <span class="rvts19">
 </span>
@@ -1691,8 +1662,6 @@ Dataset Options
 
 <span class="rvts19">
 </span>
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Create iPhone web-based documentation](http://www.helpndoc.com/feature-tour/iphone-website-generation)
 
 ### Intensity Overlay
 
@@ -1706,7 +1675,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/intensity_0023.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/intensity_0023.png)
 
 <span class="rvts14">
 </span>
@@ -1716,7 +1685,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/intensity_003.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/intensity_003.png)
 
 <span class="rvts14">
 </span>
@@ -1725,8 +1694,6 @@ Dataset Options
 
 <span class="rvts14">
 </span>
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easily create HTML Help documents](http://www.helpndoc.com/feature-tour)
 
 ### Linear and log10 Colormap
 
@@ -1761,14 +1728,12 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/viewslog_0012.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/viewslog_0012.png)
 
 <span class="rvts14">
 </span>
 
 [Back to chapter](#DatasetOptions)<span class="rvts14"> </span>[Table of contents](#Introduction)
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Create iPhone web-based documentation](http://www.helpndoc.com/feature-tour/iphone-website-generation)
 
 ### Miscellaneous
 
@@ -1786,7 +1751,7 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/views_01112.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/views_01112.png)
 
 <span class="rvts14">
 </span>
@@ -1810,7 +1775,7 @@ Dataset Options
 
 <span class="rvts32">The 2D Mouse Pointer must be enabled when defining </span>[ETDRS Grid](#etdrs)<span class="rvts32">.</span>
 
-![](lib/views_01213.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/views_01213.png)
 
 <span class="rvts14">
 </span>
@@ -1830,14 +1795,12 @@ Dataset Options
 <span class="rvts14">
 </span>
 
-![](lib/views_01315.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/views_01315.png)
 
 <span class="rvts14">
 </span>
 
 [Back to top](#Miscellaneous)<span class="rvts14"> </span>[Back to chapter](#DatasetOptions)<span class="rvts14"> </span>[Table of contents](#Introduction)
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Full-featured EPub generator](http://www.helpndoc.com/create-epub-ebooks)
 
 Supplemental Plots
 ------------------
@@ -1871,7 +1834,7 @@ Supplemental Plots
 <span class="rvts14">
 </span>
 
-![](lib/hist_0012.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/hist_0012.png)
 
 [Back to top](#SupplementalPlots)<span class="rvts14"> </span>[Back to chapter](#SupplementalPlots)<span class="rvts14"> </span>[Table of contents](#Introduction)
 
@@ -1897,7 +1860,7 @@ Supplemental Plots
 <span class="rvts14">
 </span>
 
-![](lib/hist_0023.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/hist_0023.png)
 
 <span class="rvts14">
 </span>
@@ -1941,7 +1904,7 @@ Supplemental Plots
 <span class="rvts14">
 </span>
 
-![](lib/hist_0034.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/hist_0034.png)
 
 <span class="rvts14">
 </span>
@@ -1954,9 +1917,9 @@ Supplemental Plots
 <span class="rvts14">
 </span>
 
--   <span class="rvts29">Subject</span><span class="rvts14">        </span><span class="rvts14">        </span><span class="rvts14">        </span><span class="rvts14">: Shows a histogram for a single subject. The current parameter, subject, channel and, if selected, </span>[ROI](#SelectARegionOfInterestROI)<span class="rvts14"> (default) are shown.</span>
--   <span class="rvts29">Study (Condition)</span><span class="rvts14">        </span><span class="rvts14">: Shows a histogram over all subjects within your current </span>[study](#selstudy)<span class="rvts14"> and, if chosen, </span>[condition.](#SubjectInformationManagement)
--   <span class="rvts29">Multiple Studies</span><span class="rvts14">        </span><span class="rvts14">: Shows a histogram over more than one study. To use this option, you must first </span>[define a group](#MultivariateGroupsinMultipleStud)<span class="rvts14">.</span>
+-   <span class="rvts29">Subject</span><span class="rvts14">        </span><span class="rvts14">        </span><span class="rvts14">        </span><span class="rvts14">: Shows a histogram for a single subject. The current parameter, subject, channel and, if selected, </span>[ROI](#SelectARegionOfInterestROI)<span class="rvts14"> (default) are shown.</span>
+-   <span class="rvts29">Study (Condition)</span><span class="rvts14">        </span><span class="rvts14">: Shows a histogram over all subjects within your current </span>[study](#selstudy)<span class="rvts14"> and, if chosen, </span>[condition.](#SubjectInformationManagement)
+-   <span class="rvts29">Multiple Studies</span><span class="rvts14">        </span><span class="rvts14">: Shows a histogram over more than one study. To use this option, you must first </span>[define a group](#MultivariateGroupsinMultipleStud)<span class="rvts14">.</span>
 
 <span class="rvts14">
 </span>
@@ -1969,7 +1932,7 @@ Supplemental Plots
 <span class="rvts14">
 </span>
 
-![](lib/hist_0045.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/hist_0045.png)
 
 <span class="rvts14">
 </span>
@@ -1989,7 +1952,7 @@ Supplemental Plots
 <span class="rvts14">
 </span>
 
-![](lib/hist_0056.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/hist_0056.png)
 
 [Back to top](#SupplementalPlots)<span class="rvts14"> </span>[Back to chapter](#SupplementalPlots)<span class="rvts14"> </span>[Table of contents](#Introduction)
 
@@ -2009,7 +1972,7 @@ Supplemental Plots
 <span class="rvts14">
 </span>
 
-![](lib/hozcut_0001.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/hozcut_0001.png)
 
 <span class="rvts14">
 </span>
@@ -2038,7 +2001,7 @@ Supplemental Plots
 <span class="rvts14">
 </span>
 
-![](lib/hozcut_0012.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/hozcut_0012.png)
 
 <span class="rvts14">
 </span>
@@ -2061,7 +2024,7 @@ Supplemental Plots
 <span class="rvts14">
 </span>
 
-![](lib/vertcut_0001.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/vertcut_0001.png)
 
 <span class="rvts14">
 </span>
@@ -2087,7 +2050,7 @@ Supplemental Plots
 <span class="rvts14">
 </span>
 
-![](lib/vertcut_0012.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/vertcut_0012.png)
 
 <span class="rvts14">
 </span>
@@ -2103,7 +2066,7 @@ Supplemental Plots
 <span class="rvts14">
 </span>
 
-<span class="rvts19">4.1.5  3D Cross-Sections</span>
+<span class="rvts19">4.1.5  3D Cross-Sections</span>
 
 <span class="rvts19">
 </span>
@@ -2141,7 +2104,7 @@ Supplemental Plots
 <span class="rvts19">
 </span>
 
-![](lib/crosssect3d_000.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/crosssect3d_000.png)
 
 <span class="rvts14">
 </span>
@@ -2156,7 +2119,7 @@ Supplemental Plots
 <span class="rvts14">
 </span>
 
-![](lib/crosssect3d_001.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/crosssect3d_001.png)
 
 <span class="rvts14">
 </span>
@@ -2180,7 +2143,7 @@ Supplemental Plots
 <span class="rvts14">
 </span>
 
-![](lib/padcut_000.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/padcut_000.png)
 
 <span class="rvts14">
 </span>
@@ -2195,8 +2158,6 @@ Supplemental Plots
 
 <span class="rvts14">
 </span>
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easy CHM and documentation editor](http://www.helpndoc.com)
 
 Select A Region Of Interest (ROI)
 ---------------------------------
@@ -2222,7 +2183,7 @@ Select A Region Of Interest (ROI)
 <span class="rvts14">
 </span>
 
-![](lib/views_0024.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/views_0024.png)
 
 <span class="rvts14">
 </span>
@@ -2240,7 +2201,7 @@ Select A Region Of Interest (ROI)
 <span class="rvts14">
 </span>
 
-![](lib/views_0056.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/views_0056.png)
 
 <span class="rvts14">
 </span>
@@ -2250,7 +2211,7 @@ Select A Region Of Interest (ROI)
 <span class="rvts14">
 </span>
 
-![](lib/views_0068.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/views_0068.png)
 
 <span class="rvts14">
 </span>
@@ -2284,7 +2245,7 @@ Select A Region Of Interest (ROI)
 <span class="rvts14">
 </span>
 
-![](lib/views_0034.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/views_0034.png)
 
 [Back to top](#SelectARegionOfInterestROI)<span class="rvts14"> </span>[Back to chapter](#SelectARegionOfInterestROI)<span class="rvts14"> </span>[Table of contents](#Introduction)
 
@@ -2333,8 +2294,6 @@ Select A Region Of Interest (ROI)
 <span class="rvts19">
 </span>
 
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Produce electronic books easily](http://www.helpndoc.com/create-epub-ebooks)
-
 Descriptive Statistics
 ----------------------
 
@@ -2377,7 +2336,7 @@ Descriptive Statistics
 <span class="rvts14">
 </span>
 
-![](lib/stats_0002.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/stats_0002.png)
 
 <span class="rvts14">
 </span>
@@ -2390,7 +2349,7 @@ Descriptive Statistics
 <span class="rvts14">
 </span>
 
-![](lib/stats_0012.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/stats_0012.png)
 
 <span class="rvts14">
 </span>
@@ -2418,7 +2377,7 @@ Descriptive Statistics
 <span class="rvts14">
 </span>
 
-![](lib/statswindow_000.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/statswindow_000.png)
 
 <span class="rvts14">
 </span>
@@ -2430,8 +2389,6 @@ Descriptive Statistics
 
 <span class="rvts14">
 </span>
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free help authoring environment](http://www.helpndoc.com/help-authoring-tool)
 
 ### Selection
 
@@ -2460,7 +2417,7 @@ Descriptive Statistics
 <span class="rvts19">
 </span>
 
-<span class="rvts29">4.4.1  Study</span>
+<span class="rvts29">4.4.1  Study</span>
 
 <span class="rvts14">
 </span>
@@ -2470,7 +2427,7 @@ Descriptive Statistics
 <span class="rvts14">
 </span>
 
-![](lib/stats_0023.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/stats_0023.png)
 
 <span class="rvts14">
 </span>
@@ -2490,7 +2447,7 @@ Descriptive Statistics
 <span class="rvts14">
 </span>
 
-![](lib/stats_0034.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/stats_0034.png)
 
 <span class="rvts14">
 </span>
@@ -2510,7 +2467,7 @@ Descriptive Statistics
 <span class="rvts14">
 </span>
 
-![](lib/stats_0067.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/stats_0067.png)
 
 [
 ](#Selection2)
@@ -2533,7 +2490,7 @@ Descriptive Statistics
 <span class="rvts14">
 </span>
 
-![](lib/stats_0045.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/stats_0045.png)
 
 <span class="rvts14">
 </span>
@@ -2556,14 +2513,12 @@ Descriptive Statistics
 <span class="rvts14">
 </span>
 
-![](lib/stats_0056.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/stats_0056.png)
 
 <span class="rvts14">
 </span>
 
 [Back to top](#Selection2)<span class="rvts14"> </span>[Back to chapter](#DescriptiveStatistics)[Table of contents](#Introduction)
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[News and information about help authoring tools and software](http://www.helpauthoringsoftware.com)
 
 ### Histogram and Statistics
 
@@ -2585,7 +2540,7 @@ Descriptive Statistics
 <span class="rvts14">
 </span>
 
-![](lib/stats_0078.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/stats_0078.png)
 
 <span class="rvts14">
 </span>
@@ -2598,7 +2553,7 @@ Descriptive Statistics
 <span class="rvts14">
 </span>
 
-![](lib/stats_0089.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/stats_0089.png)
 
 <span class="rvts14">
 </span>
@@ -2630,14 +2585,12 @@ Descriptive Statistics
 <span class="rvts14">
 </span>
 
-![](lib/stats_009.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/stats_009.png)
 
 <span class="rvts14">
 </span>
 
 [Back to top](#HistogramandStatistics)<span class="rvts14"> </span>[Back to chapter](#DescriptiveStatistics)[Table of contents](#Introduction)
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Generate Kindle eBooks with ease](http://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle)
 
 ### Export
 
@@ -2664,7 +2617,7 @@ Descriptive Statistics
 <span class="rvts14">
 </span>
 
-![](lib/stats_011.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/stats_011.png)
 
 <span class="rvts14">
 </span>
@@ -2677,14 +2630,12 @@ Descriptive Statistics
 <span class="rvts14">
 </span>
 
-![](lib/stats_012.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/stats_012.png)
 
 <span class="rvts14">
 </span>
 
 [Back to top](#Export3)<span class="rvts14"> </span>[Back to chapter](#DescriptiveStatistics)[Table of contents](#Introduction)
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free help authoring environment](http://www.helpndoc.com/help-authoring-tool)
 
 Multivariate Groups
 -------------------
@@ -2726,7 +2677,7 @@ Multivariate Groups
 <span class="rvts14">
 </span>
 
-![](lib/scatter_000.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/scatter_000.png)
 
 <span class="rvts14">
 </span>
@@ -2736,7 +2687,7 @@ Multivariate Groups
 <span class="rvts14">
 </span>
 
-![](lib/scatter_001.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/scatter_001.png)
 
 <span class="rvts19">
 </span>
@@ -2761,8 +2712,6 @@ Multivariate Groups
 <span class="rvts14">
 </span>
 
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free help authoring tool](http://www.helpndoc.com/help-authoring-tool)
-
 ### Multivariate Selection
 
 <span class="rvts14">
@@ -2779,7 +2728,7 @@ Multivariate Groups
 <span class="rvts14">
 </span>
 
-![](lib/scatter_0023.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/scatter_0023.png)
 
 -   <span class="rvts29">Add :</span><span class="rvts14"> First </span><span class="rvts13">select</span><span class="rvts14"> a study from the </span><span class="rvts15">Study Selection </span><span class="rvts14">list by clicking on it. Then type in the name of your multivariate group in the box on the right (here: Cluster\_NewName) and confirm by clicking on the button labeled </span><span class="rvts15">Add</span><span class="rvts14">. </span>
 -   <span class="rvts29">Delete:</span><span class="rvts14"> Click on the group you wish to delete. Then confirm by clicking on the button labeled </span><span class="rvts15">Delete</span><span class="rvts14">. </span>
@@ -2795,8 +2744,6 @@ Multivariate Groups
 
 [Back to top](#MultivariateSelection)<span class="rvts14"> </span>[Back to chapter](#MultivariateGroups)[Table of contents](#Introduction)
 
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Produce Kindle eBooks easily](http://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle)
-
 ### Multivariate Group Definition
 
 <span class="rvts14">Use Multivariate Selection to define x and y axis parameters for visualization of a scatter plot. These options are marked by a red frame in the picture below.</span>
@@ -2804,7 +2751,7 @@ Multivariate Groups
 <span class="rvts14">
 </span>
 
-![](lib/scatter_003.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/scatter_003.png)
 
 <span class="rvts14">
 </span>
@@ -2836,8 +2783,6 @@ Multivariate Groups
 <span class="rvts19">
 </span>
 
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free EPub and documentation generator](http://www.helpndoc.com)
-
 ### Multivariate Groups in Multiple Studies
 
 <span class="rvts14">A multivariate group in multiple studies is a group which contains the same x and y axis parameters for different studies.</span>
@@ -2853,7 +2798,7 @@ Multivariate Groups
 <span class="rvts14">
 </span>
 
-![](lib/scatter_0078.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/scatter_0078.png)
 
 <span class="rvts14">
 </span>
@@ -2908,7 +2853,7 @@ Multivariate Groups
 <span class="rvts14">
 </span>
 
-![](lib/scatter_009.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/scatter_009.png)
 
 <span class="rvts14">
 </span>
@@ -2926,14 +2871,12 @@ Multivariate Groups
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_statoptions002.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_statoptions002.png)
 
 <span class="rvts14">
 </span>
 
 [Back to top](#MultivariateGroupsinMultipleStud)<span class="rvts14"> </span>[Back to chapter](#MultivariateGroups)[Table of contents](#Introduction)
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Single source CHM, PDF, DOC and HTML Help creation](http://www.helpndoc.com/help-authoring-tool)
 
 ### Visualize Multivariate Groups
 
@@ -2947,7 +2890,7 @@ Multivariate Groups
 <span class="rvts14">
 </span>
 
-![](lib/scatter_005.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/scatter_005.png)
 
 <span class="rvts14">
 </span>
@@ -2962,7 +2905,7 @@ Multivariate Groups
 <span class="rvts14">
 </span>
 
-![](lib/scatter_006.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/scatter_006.png)
 
 <span class="rvts14">
 </span>
@@ -2974,8 +2917,6 @@ Multivariate Groups
 
 <span class="rvts14">
 </span>
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easily create PDF Help documents](http://www.helpndoc.com/feature-tour)
 
 Group Comparison
 ----------------
@@ -3031,7 +2972,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_000.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_000.png)
 
 <span class="rvts14">
 </span>
@@ -3044,7 +2985,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_001.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_001.png)
 
 <span class="rvts14">
 </span>
@@ -3056,8 +2997,6 @@ Group Comparison
 
 <span class="rvts14">
 </span>
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free PDF documentation generator](http://www.helpndoc.com)
 
 ### Selection
 
@@ -3086,7 +3025,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_0023.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_0023.png)
 
 <span class="rvts14">
 </span>
@@ -3096,7 +3035,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_002.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_002.png)
 
 <span class="rvts14">
 </span>
@@ -3106,7 +3045,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_0045.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_0045.png)
 
 <span class="rvts14">
 </span>
@@ -3119,7 +3058,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_0056.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_0056.png)
 
 <span class="rvts14">
 </span>
@@ -3132,7 +3071,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_0067.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_0067.png)
 
 <span class="rvts14">
 </span>
@@ -3142,7 +3081,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_003.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_003.png)
 
 <span class="rvts14">
 </span>
@@ -3167,7 +3106,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_0078.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_0078.png)
 
 <span class="rvts14">
 </span>
@@ -3180,7 +3119,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_004.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_004.png)
 
 <span class="rvts14">
 </span>
@@ -3200,7 +3139,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_00910.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_00910.png)
 
 <span class="rvts19">
 </span>
@@ -3210,14 +3149,12 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_01011.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_01011.png)
 
 <span class="rvts14">
 </span>
 
 [Back to top](#Selection1)<span class="rvts14"> </span>[Back to chapter](#GroupComparison)[Table of contents](#Introduction)
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Generate EPub eBooks with ease](http://www.helpndoc.com/create-epub-ebooks)
 
 ### Display Group Comparison
 
@@ -3231,7 +3168,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_012.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_012.png)
 
 <span class="rvts14">
 </span>
@@ -3260,8 +3197,6 @@ Group Comparison
 
 [Back to top](#DisplayGroupComparison)<span class="rvts14"> </span>[Back to chapter](#GroupComparison)[Table of contents](#Introduction)
 
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easily create EPub books](http://www.helpndoc.com/feature-tour)
-
 ### T-Test
 
 <span class="rvts14">Using the t-test, you can compare the statistics of pathologic and control group and find a suitable classifier to distinguish these groups. The two options are:</span>
@@ -3269,8 +3204,8 @@ Group Comparison
 <span class="rvts14">
 </span>
 
--   [One-sample paired t-test](#osp)<span class="rvts14">        </span><span class="rvts14">: Test whether your data comes from a standard normal distribution</span>
--   [Two-sample t-test](#ts)<span class="rvts13">        </span><span class="rvts14">        </span><span class="rvts14">: Test the relation of the mean values from two independent samples. Use </span>[Wilcoxon](#WilcoxonTest)<span class="rvts14">-test if your data does not come from a normal distribution.</span>
+-   [One-sample paired t-test](#osp)<span class="rvts14">        </span><span class="rvts14">: Test whether your data comes from a standard normal distribution</span>
+-   [Two-sample t-test](#ts)<span class="rvts13">        </span><span class="rvts14">        </span><span class="rvts14">: Test the relation of the mean values from two independent samples. Use </span>[Wilcoxon](#WilcoxonTest)<span class="rvts14">-test if your data does not come from a normal distribution.</span>
 
 <span class="rvts14">
 </span>
@@ -3291,8 +3226,8 @@ Group Comparison
 <span class="rvts14">
 </span>
 
--   [Group Information](#GroupInformation)<span class="rvts14">        </span><span class="rvts14">: Table and visualization of histogram data. This is the same for all tests.</span>
--   [Test Results](#TTest)<span class="rvts14">        </span><span class="rvts14">        </span><span class="rvts14">: Test Results. See </span>[one-sample paired t-test](#osp)<span class="rvts14"> and </span>[two-sample t-test](#ts)<span class="rvts14"> for more information.</span>
+-   [Group Information](#GroupInformation)<span class="rvts14">        </span><span class="rvts14">: Table and visualization of histogram data. This is the same for all tests.</span>
+-   [Test Results](#TTest)<span class="rvts14">        </span><span class="rvts14">        </span><span class="rvts14">: Test Results. See </span>[one-sample paired t-test](#osp)<span class="rvts14"> and </span>[two-sample t-test](#ts)<span class="rvts14"> for more information.</span>
 
 <span class="rvts14">
 </span>
@@ -3300,7 +3235,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/ttest_000.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/ttest_000.png)
 
 <span class="rvts14">
 </span>
@@ -3334,7 +3269,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/ttest_001.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/ttest_001.png)
 
 <span class="rvts29">
 </span>
@@ -3371,8 +3306,6 @@ Group Comparison
 
 [Back to top](#TTest)<span class="rvts14"> </span>[Back to chapter](#GroupComparison)[Table of contents](#Introduction)
 
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free HTML Help documentation generator](http://www.helpndoc.com)
-
 ### Wilcoxon Test
 
 <span class="rvts14">Using Wilcoxon Tests, you can compare the statistics of pathologic and control group and find a suitable classifier to distinguish these groups. The two options are:</span>
@@ -3383,8 +3316,8 @@ Group Comparison
 <span class="rvts14">
 </span>
 
--   <span class="rvts14">Wilcoxon </span>[signed rank test](#srt)<span class="rvts14"> : Test whether the population mean ranks on your data differ  </span>
--   <span class="rvts14">Wilcoxon </span>[rank-sum test](#rst)<span class="rvts14"> </span><span class="rvts14">        </span><span class="rvts14">:  Test whether your groups belong to the same population</span>
+-   <span class="rvts14">Wilcoxon </span>[signed rank test](#srt)<span class="rvts14"> : Test whether the population mean ranks on your data differ  </span>
+-   <span class="rvts14">Wilcoxon </span>[rank-sum test](#rst)<span class="rvts14"> </span><span class="rvts14">        </span><span class="rvts14">:  Test whether your groups belong to the same population</span>
 
 <span class="rvts14">
 </span>
@@ -3402,8 +3335,8 @@ Group Comparison
 <span class="rvts14">
 </span>
 
--   [Group Information](#GroupInformation)<span class="rvts14">        </span><span class="rvts14">: Table and visualization of histogram data. This is the same for all tests.</span>
--   [Test Results](#TTest)<span class="rvts14">        </span><span class="rvts14">        </span><span class="rvts14">: Test Results. See  for more information.</span>
+-   [Group Information](#GroupInformation)<span class="rvts14">        </span><span class="rvts14">: Table and visualization of histogram data. This is the same for all tests.</span>
+-   [Test Results](#TTest)<span class="rvts14">        </span><span class="rvts14">        </span><span class="rvts14">: Test Results. See  for more information.</span>
 
 <span class="rvts14">
 </span>
@@ -3476,8 +3409,6 @@ Group Comparison
 
 [Back to top](#WilcoxonTest)<span class="rvts14"> </span>[Back to chapter](#GroupComparison)[Table of contents](#Introduction)
 
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Write eBooks for the Kindle](http://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle)
-
 ### Holm-Bonferroni Method
 
 <span class="rvts14">With Holm-Bonferroni Method, you can compare the statistics of pathologic and control group and find a suitable classifier to distinguish these groups. To use Holm-Bonferroni Method, chose this option in the test section and select parameters as described </span>[above](#Selection1)<span class="rvts14">. After clicking on </span>[update](#DisplayGroupComparison)<span class="rvts14">, the FLIMXVis Group Comparison window will look like the example seen below.</span>
@@ -3500,7 +3431,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_013.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_013.png)
 
 <span class="rvts14">
 </span>
@@ -3532,7 +3463,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_014.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_014.png)
 
 <span class="rvts14">
 </span>
@@ -3590,7 +3521,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_019.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_019.png)
 
 [
 ](#Introduction)
@@ -3619,7 +3550,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_022.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_022.png)
 
 <span class="rvts14">
 </span>
@@ -3629,7 +3560,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_025.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_025.png)
 
 <span class="rvts14">
 </span>
@@ -3659,7 +3590,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_023.png)<span class="rvts14"> </span>
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_023.png)<span class="rvts14"> </span>
 
 <span class="rvts14">
 </span>
@@ -3677,7 +3608,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_026.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_026.png)
 
 <span class="rvts14">
 </span>
@@ -3697,7 +3628,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_027.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_027.png)
 
 <span class="rvts14">
 </span>
@@ -3709,8 +3640,6 @@ Group Comparison
 
 <span class="rvts14">
 </span>
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Full-featured multi-format Help generator](http://www.helpndoc.com/help-authoring-tool)
 
 ### Group Information
 
@@ -3731,7 +3660,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_016.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_016.png)
 
 <span class="rvts14">
 </span>
@@ -3741,7 +3670,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_01718.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_01718.png)
 
 <span class="rvts29">
 </span>
@@ -3765,7 +3694,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_018.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_018.png)
 
 <span class="rvts14">
 </span>
@@ -3808,7 +3737,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_021.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_021.png)
 
 <span class="rvts14">
 </span>
@@ -3837,8 +3766,6 @@ Group Comparison
 </span>
 
 [Back to top](#HolmBonferroniMethod)<span class="rvts14"> </span>[Back to chapter](#GroupComparison)[Table of contents](#Introduction)
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Easily create Help documents](http://www.helpndoc.com/feature-tour)
 
 ### Export
 
@@ -3887,7 +3814,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_008.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_008.png)
 
 <span class="rvts14">
 </span>
@@ -3900,7 +3827,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_011.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_011.png)
 
 <span class="rvts14">
 </span>
@@ -3930,7 +3857,7 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_009.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_009.png)
 
 <span class="rvts14">
 </span>
@@ -3943,14 +3870,12 @@ Group Comparison
 <span class="rvts14">
 </span>
 
-![](lib/groupcomp_010.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/groupcomp_010.png)
 
 <span class="rvts14">
 </span>
 
 [Back to top](#Export2)<span class="rvts14"> </span>[Back to chapter](#GroupComparison)[Table of contents](#Introduction)
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free EPub producer](http://www.helpndoc.com/create-epub-ebooks)
 
 Export
 ------
@@ -3995,7 +3920,7 @@ Export
 <span class="rvts14">
 </span>
 
-![](lib/export_0013.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/export_0013.png)
 
 <span class="rvts14">
 </span>
@@ -4005,7 +3930,7 @@ Export
 <span class="rvts14">
 </span>
 
-![](lib/export_0023.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/export_0023.png)
 
 <span class="rvts14">
 </span>
@@ -4015,7 +3940,7 @@ Export
 <span class="rvts14">
 </span>
 
-![](lib/export_0034.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/export_0034.png)
 
 <span class="rvts14">
 </span>
@@ -4045,7 +3970,7 @@ Export
 <span class="rvts14">
 </span>
 
-![](lib/export_0045.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/export_0045.png)
 
 <span class="rvts14">
 </span>
@@ -4055,7 +3980,7 @@ Export
 <span class="rvts14">
 </span>
 
-![](lib/export_0056.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/export_0056.png)
 
 <span class="rvts14">
 </span>
@@ -4098,8 +4023,6 @@ Export
 <span class="rvts14">
 </span>
 
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free CHM Help documentation generator](http://www.helpndoc.com)
-
 Settings
 --------
 
@@ -4117,8 +4040,6 @@ Settings
 <span class="rvts14">
 </span>
 
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free EPub producer](http://www.helpndoc.com/create-epub-ebooks)
-
 ### Filtering
 
 <span class="rvts14">To open FLIMX Filtering Options from FLIMXVIS,</span>
@@ -4126,7 +4047,7 @@ Settings
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Settings</span><span class="rvts14"> and select</span><span class="rvts16"> </span><span class="rvts15">Filtering</span>
+<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Settings</span><span class="rvts14"> and select</span><span class="rvts16"> </span><span class="rvts15">Filtering</span>
 
 <span class="rvts15">
 </span>
@@ -4136,7 +4057,7 @@ Settings
 <span class="rvts15">
 </span>
 
-![](lib/flimxvis_filtoptions0001.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_filtoptions0001.png)
 
 <span class="rvts14">
 </span>
@@ -4149,7 +4070,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_filtoptions0012.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_filtoptions0012.png)
 
 <span class="rvts14">
 </span>
@@ -4180,7 +4101,7 @@ Settings
 
 <span class="rvts14">To reset filter settings, click on </span><span class="rvts15">Default</span><span class="rvts14">. To apply your filtering options, click </span><span class="rvts15">OK</span><span class="rvts14">. To close the window without saving, click </span><span class="rvts15">Cancel</span><span class="rvts14">.</span>
 
-![](lib/flimxvis_filtoptions0023.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_filtoptions0023.png)
 
 <span class="rvts14">
 </span>
@@ -4190,8 +4111,6 @@ Settings
 <span class="rvts14">
 </span>
 
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[What is a Help Authoring tool?](http://www.helpauthoringsoftware.com)
-
 ### Statistics
 
 <span class="rvts14">To open FLIMX Statistics Options from FLIMXVIS,</span>
@@ -4199,7 +4118,7 @@ Settings
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Settings</span><span class="rvts14"> and select</span><span class="rvts16"> </span><span class="rvts15">Statistics</span>
+<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Settings</span><span class="rvts14"> and select</span><span class="rvts16"> </span><span class="rvts15">Statistics</span>
 
 <span class="rvts15">
 </span>
@@ -4217,7 +4136,7 @@ Settings
 <span class="rvts15">
 </span>
 
-![](lib/flimxvis_statoptions0002.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_statoptions0002.png)
 
 <span class="rvts14">
 </span>
@@ -4245,14 +4164,12 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_statoptions001.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_statoptions001.png)
 
 <span class="rvts14">
 </span>
 
 [Back to top](#Statistics)<span class="rvts14"> </span>[Back to chapter](#Settings)[Table of contents](#Introduction)
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free PDF documentation generator](http://www.helpndoc.com)
 
 ### Export
 
@@ -4261,7 +4178,7 @@ Settings
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Settings</span><span class="rvts14"> and select</span><span class="rvts16"> </span><span class="rvts15">Export</span>
+<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Settings</span><span class="rvts14"> and select</span><span class="rvts16"> </span><span class="rvts15">Export</span>
 
 <span class="rvts15">
 </span>
@@ -4271,7 +4188,7 @@ Settings
 <span class="rvts15">
 </span>
 
-![](lib/flimxvis_exportoptions000.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_exportoptions000.png)
 
 <span class="rvts14">
 </span>
@@ -4284,7 +4201,7 @@ Settings
 <span class="rvts14">
 </span>
 
-<span class="rvts14"> </span>![](lib/flimxvis_exportoptions001.png)
+<span class="rvts14"> </span>![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_exportoptions001.png)
 
 <span class="rvts14">
 </span>
@@ -4313,16 +4230,14 @@ Settings
 
 [Back to top](#Export)<span class="rvts14"> </span>[Back to chapter](#Settings)[Table of contents](#Introduction)
 
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free help authoring tool](http://www.helpndoc.com/help-authoring-tool)
-
 ### Visualization
 
-<span class="rvts14">To open FLIMX Visualization Options from </span>[FLIMXVIS](#FLIMXVis)<span class="rvts14">,  </span>
+<span class="rvts14">To open FLIMX Visualization Options from </span>[FLIMXVIS](#FLIMXVis)<span class="rvts14">,  </span>
 
 <span class="rvts14">
 </span>
 
-<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Settings</span><span class="rvts14"> &gt; </span><span class="rvts15">Visualization</span>
+<span class="rvts14">        </span><span class="rvts14">Open menu item </span><span class="rvts15">Settings</span><span class="rvts14"> &gt; </span><span class="rvts15">Visualization</span>
 
 <span class="rvts15">
 </span>
@@ -4332,7 +4247,7 @@ Settings
 <span class="rvts15">
 </span>
 
-![](lib/flimxvis_visoptions0001.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_visoptions0001.png)
 
 <span class="rvts14">
 </span>
@@ -4342,7 +4257,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_visoptions0012.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_visoptions0012.png)
 
 <span class="rvts14">
 </span>
@@ -4374,7 +4289,7 @@ Settings
 <span class="rvts33">
 </span>
 
-![](lib/flimxvis_visoptions0023.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_visoptions0023.png)
 
 <span class="rvts29">
 </span>
@@ -4389,7 +4304,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/NeuesElement3.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/NeuesElement3.png)
 
 <span class="rvts14">
 </span>
@@ -4407,7 +4322,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_visoptions016.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_visoptions016.png)
 
 <span class="rvts29">
 </span>
@@ -4435,7 +4350,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_visoptions0034.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_visoptions0034.png)
 
 <span class="rvts14">
 </span>
@@ -4456,7 +4371,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_visoptions011.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_visoptions011.png)
 
 <span class="rvts14">
 </span>
@@ -4474,7 +4389,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_visoptions0045.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_visoptions0045.png)
 
 <span class="rvts33">
 </span>
@@ -4499,7 +4414,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_visoptions0067.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_visoptions0067.png)
 
 <span class="rvts14">
 </span>
@@ -4509,7 +4424,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_visoptions0078.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_visoptions0078.png)
 
 <span class="rvts14">
 </span>
@@ -4533,7 +4448,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_visoptions0089.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_visoptions0089.png)
 
 <span class="rvts14">
 </span>
@@ -4543,7 +4458,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_visoptions00910.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_visoptions00910.png)
 
 <span class="rvts14">
 </span>
@@ -4567,7 +4482,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/visoptions3d_000.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/visoptions3d_000.png)
 
 <span class="rvts14">
 </span>
@@ -4582,7 +4497,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/visoptions3d_0012.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/visoptions3d_0012.png)
 
 <span class="rvts14">
 </span>
@@ -4600,7 +4515,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/padcut_000.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/padcut_000.png)
 
 <span class="rvts14">
 </span>
@@ -4618,7 +4533,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/visoptions3d_002.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/visoptions3d_002.png)
 
 <span class="rvts14">
 </span>
@@ -4633,7 +4548,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/visoptions3d_003.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/visoptions3d_003.png)
 
 <span class="rvts14">
 </span>
@@ -4646,7 +4561,7 @@ Settings
 <span class="rvts29">
 </span>
 
-<span class="rvts14">When using </span>[multivariate](#multiv)<span class="rvts14"> view, FLIMXVis allows you to use separate offset and scaling parameters for each stacked plot. This might be useful when visualizing two </span><span class="rvts13">FLIM Parameters</span><span class="rvts14"> with  different properties. </span>
+<span class="rvts14">When using </span>[multivariate](#multiv)<span class="rvts14"> view, FLIMXVis allows you to use separate offset and scaling parameters for each stacked plot. This might be useful when visualizing two </span><span class="rvts13">FLIM Parameters</span><span class="rvts14"> with  different properties. </span>
 
 <span class="rvts14">
 </span>
@@ -4666,7 +4581,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_visoptions0045.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_visoptions0045.png)
 
 <span class="rvts14">
 </span>
@@ -4690,7 +4605,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_visoptions013.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_visoptions013.png)
 
 <span class="rvts19">
 </span>
@@ -4705,7 +4620,7 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_visoptions014.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_visoptions014.png)
 
 <span class="rvts29">
 </span>
@@ -4715,16 +4630,16 @@ Settings
 <span class="rvts29">
 </span>
 
-<span class="rvts14">To set a Window size for FLIMXVis, click on the arrow next to your current window size as demonstrated in the picture below.  Select which window size you wish to use by clicking on it. Select </span><span class="rvts15">OK</span><span class="rvts14"> to save your settings and close the window or </span><span class="rvts15">Cancel</span><span class="rvts14"> to exit without saving.</span>
+<span class="rvts14">To set a Window size for FLIMXVis, click on the arrow next to your current window size as demonstrated in the picture below.  Select which window size you wish to use by clicking on it. Select </span><span class="rvts15">OK</span><span class="rvts14"> to save your settings and close the window or </span><span class="rvts15">Cancel</span><span class="rvts14"> to exit without saving.</span>
 
--   <span class="rvts29">Small</span><span class="rvts29">        </span><span class="rvts14">: Optimized for a resolution of 1366x768 pixels</span>
--   <span class="rvts29">Medium</span><span class="rvts29">        </span><span class="rvts14">: Any resolution in between</span>
--   <span class="rvts29">Large</span><span class="rvts29">        </span><span class="rvts14">: Optimized for Full HD resolution (1920x1080)</span>
+-   <span class="rvts29">Small</span><span class="rvts29">        </span><span class="rvts14">: Optimized for a resolution of 1366x768 pixels</span>
+-   <span class="rvts29">Medium</span><span class="rvts29">        </span><span class="rvts14">: Any resolution in between</span>
+-   <span class="rvts29">Large</span><span class="rvts29">        </span><span class="rvts14">: Optimized for Full HD resolution (1920x1080)</span>
 
 <span class="rvts29">
 </span>
 
-![](lib/flimxvis_guioptions001.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_guioptions001.png)
 
 <span class="rvts33">
 </span>
@@ -4739,14 +4654,12 @@ Settings
 <span class="rvts14">
 </span>
 
-![](lib/flimxvis_guioptions000.png)
+![](https://github.com/M-Klemm/FLIMX/wiki/lib/flimxvis_guioptions000.png)
 
 <span class="rvts14">
 </span>
 
 [Back to top](#Visualization)<span class="rvts14"> </span>[Back to chapter](#Settings)[Table of contents](#Introduction)
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Free help authoring environment](http://www.helpndoc.com/help-authoring-tool)
 
 Glossary
 ========
@@ -4765,8 +4678,6 @@ Glossary
 <span class="rvts14">
 </span>
 
-<span class="rvts14">FLIM Parameters are....blabla...</span>
-
-<span class="rvts11">Created with the Personal Edition of HelpNDoc: </span>[Generate Kindle eBooks with ease](http://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle)
+<span class="rvts14">FLIM Parameters are... [toDO]</span>
 
 Copyright © 2015 by Karina Kring and Matthias Klemm. All Rights Reserved.
