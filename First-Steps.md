@@ -1,0 +1,1 @@
+A complete user guide is available from [www.flimx.de](www.flimx.de)
