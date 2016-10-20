@@ -1,12 +1,14 @@
 ### Naming Conventions
-
 * **Classes**	MyClass
 * **Member functions**	myFunction
-* **Member variables**	m_typeMeaningfulName
+* **Member variables**	meaningfulName
+* **Handles of GUIs**   uicontroltypeMeaningfulName
 
 ### Readability and Understandability
 * avoid complex and condensed expressions
 * use meaningful variable names
+* do not add unnecessary spaces and blank lines
+* use brackets for "if" statements (and also for similar statements such as e.g. "while")
 
 ### Commit Policy
 * if you add new functions/classes ensure everything is documented properly
